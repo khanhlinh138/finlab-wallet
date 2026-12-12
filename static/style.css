@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    margin: 0;
+    padding: 40px;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+h1 {
+    color: #2563eb;
+}
+
+h2 {
+    color: #334155;
+}
+
+.balance {
+    background: #dbeafe;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+input, select, button {
+    padding: 12px;
+    margin: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+.transaction {
+    background: #f1f5f9;
+    padding: 12px;
+    margin: 8px;
+    border-radius: 6px;
+}
