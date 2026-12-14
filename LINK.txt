@@ -1,2 +1,4 @@
 GitHub: https://github.com/khanhlinh138/finlab-wallet
-Commit: 799dea4133d02196967b7a68381c3b173d0d452e
+Branch: main
+Tag: th02
+Commit: 0e6cdabc2d121270fe9dcc7ef35d8e73c142b264
