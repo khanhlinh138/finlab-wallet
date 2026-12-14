@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>FinLab Wallet</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>FinLab Wallet</h1>
+        <h2>Ví điện tử cá nhân</h2>
+
+        <div class="balance">
+            <h3>Số dư hiện tại</h3>
+            <h1>{{ balance }} VNĐ</h1>
+        </div>
+
+        <h2>Thêm giao dịch</h2>
+
+        <form action="/add" method="POST">
+            <input type="text" name="description"
+                   placeholder="Nội dung giao dịch" required>
+
+            <input type="number" name="amount"
+                   placeholder="Số tiền" min="1" required>
+
+            <select name="type">
+                <option value="income">Thu nhập</option>
+                <option value="expense">Chi tiêu</option>
+            </select>
+
+            <button type="submit">Thêm giao dịch</button>
+        </form>
+
+        <h2>Lịch sử giao dịch</h2>
+
+        {% for item in transactions %}
+        <div class="transaction">
+            {{ item.description }} -
+            {{ item.amount }} VNĐ -
+            {{ item.type }}
+        </div>
+        {% endfor %}
+    </div>
+</body>
+</html>
