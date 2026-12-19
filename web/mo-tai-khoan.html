@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mở tài khoản trực tuyến – FinLab Bank</title>
+    <meta name="description" content="Form mở tài khoản trực tuyến FinLab Bank.">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .form-container {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px #00000012;
+        }
+
+        fieldset {
+            border: 1px solid #ccd5df;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 22px;
+        }
+
+        legend {
+            color: #123b66;
+            font-weight: bold;
+            padding: 0 10px;
+        }
+
+        .field {
+            margin-bottom: 18px;
+        }
+
+        .field label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+
+        .field input {
+            width: 100%;
+            padding: 11px;
+            border: 1px solid #ccd5df;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+
+        .hint {
+            display: block;
+            color: #64748b;
+            font-size: 13px;
+            margin-top: 5px;
+        }
+
+        .note {
+            background: #e2edf8;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .consent {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .consent input {
+            margin-top: 6px;
+        }
+
+        .form-button {
+            background: #123b66;
+            color: white;
+            padding: 12px 22px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .form-button:hover {
+            background: #20558a;
+        }
+    </style>
+</head>
+
+<body>
+
+<a href="#noi-dung" class="skip-link">Bỏ qua điều hướng</a>
+
+<header class="site-header">
+    <img src="img/logo.svg" alt="FinLab Bank">
+
+    <nav class="site-nav" aria-label="Điều hướng chính">
+        <a href="index.html">Trang chủ</a>
+        <a href="mo-tai-khoan.html" aria-current="page">Mở tài khoản</a>
+        <a href="chuyen-tien.html">Chuyển tiền</a>
+    </nav>
+</header>
+
+<main id="noi-dung" class="container">
+
+    <div class="form-container">
+
+        <h1>Mở tài khoản trực tuyến</h1>
+
+        <p>
+            Chào mừng bạn đến với FinLab Bank.
+            Vui lòng điền đầy đủ thông tin để đăng ký tài khoản mô phỏng.
+        </p>
+
+        <form action="#" method="get">
+
+            <fieldset>
+                <legend>Thông tin cá nhân</legend>
+
+                <div class="field">
+                    <label for="ho_ten">Họ và tên *</label>
+                    <input
+                        id="ho_ten"
+                        name="ho_ten"
+                        type="text"
+                        required
+                        minlength="2"
+                        maxlength="80"
+                        autocomplete="name"
+                        aria-describedby="ho_ten_hint">
+
+                    <span id="ho_ten_hint" class="hint">
+                        Ghi đúng họ tên như trên căn cước, có dấu.
+                    </span>
+                </div>
+
+                <div class="field">
+                    <label for="ngay_sinh">Ngày sinh *</label>
+                    <input
+                        id="ngay_sinh"
+                        name="ngay_sinh"
+                        type="date"
+                        required
+                        min="1900-01-01"
+                        max="2008-11-30"
+                        autocomplete="bday"
+                        aria-describedby="ngay_sinh_hint">
+
+                    <span id="ngay_sinh_hint" class="hint">
+                        Người đăng ký phải đủ 18 tuổi.
+                    </span>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Thông tin liên hệ</legend>
+
+                <div class="field">
+                    <label for="email">Địa chỉ email *</label>
+                    <input
+                        id="email"
+                        name="email"
+                        type="email"
+                        required
+                        maxlength="120"
+                        autocomplete="email"
+                        placeholder="example@gmail.com">
+
+                    <span class="hint">
+                        Nhập email hợp lệ để liên hệ.
+                    </span>
+                </div>
+
+                <div class="field">
+                    <label for="dien_thoai">Số điện thoại *</label>
+                    <input
+                        id="dien_thoai"
+                        name="dien_thoai"
+                        type="tel"
+                        required
+                        pattern="0[0-9]{9}"
+                        minlength="10"
+                        maxlength="10"
+                        inputmode="numeric"
+                        autocomplete="tel"
+                        aria-describedby="phone_hint">
+
+                    <span id="phone_hint" class="hint">
+                        Số điện thoại gồm 10 chữ số và bắt đầu bằng số 0.
+                    </span>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Đồng ý xử lý dữ liệu cá nhân</legend>
+
+                <p class="note">
+                    FinLab xử lý họ tên, ngày sinh, email và số điện thoại
+                    để định danh khách hàng và mở tài khoản.
+                    Dữ liệu được lưu trong thời gian duy trì tài khoản.
+                    Bạn có quyền rút lại sự đồng ý theo Luật Bảo vệ dữ liệu
+                    cá nhân số 91/2025/QH15.
+                </p>
+
+                <div class="consent">
+                    <input
+                        id="dong_y"
+                        name="dong_y"
+                        type="checkbox"
+                        value="co"
+                        required>
+
+                    <label for="dong_y">
+                        Tôi đồng ý cho FinLab xử lý dữ liệu cá nhân vào
+                        mục đích mở và quản lý tài khoản. *
+                    </label>
+                </div>
+            </fieldset>
+
+            <button type="submit" class="form-button">
+                Đăng ký tài khoản
+            </button>
+
+            <button type="reset" class="form-button">
+                Nhập lại
+            </button>
+
+        </form>
+
+    </div>
+
+</main>
+
+<footer>
+    <p>
+        FinLab Wallet – Sản phẩm và dữ liệu chỉ dùng cho mục đích học tập,
+        mô phỏng.
+    </p>
+</footer>
+<script>
+document.querySelector("form").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    if (!this.checkValidity()) {
+        this.reportValidity();
+        return;
+    }
+
+    alert("Thông tin hợp lệ! Đây là biểu mẫu mô phỏng, chưa lưu tài khoản.");
+});
+</script>
+</body>
+</html>

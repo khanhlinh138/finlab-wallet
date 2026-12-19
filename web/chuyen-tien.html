@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chuyển tiền – FinLab Bank</title>
+    <meta name="description" content="Form chuyển tiền mô phỏng FinLab Bank.">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .form-container {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px #00000012;
+        }
+
+        fieldset {
+            border: 1px solid #ccd5df;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 22px;
+        }
+
+        legend {
+            color: #123b66;
+            font-weight: bold;
+            padding: 0 10px;
+        }
+
+        .field {
+            margin-bottom: 18px;
+        }
+
+        .field label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+
+        .field input,
+        .field select {
+            width: 100%;
+            padding: 11px;
+            border: 1px solid #ccd5df;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+
+        .hint {
+            display: block;
+            color: #64748b;
+            font-size: 13px;
+            margin-top: 5px;
+        }
+
+        .form-button {
+            display: inline-block;
+            background: #123b66;
+            color: white;
+            padding: 12px 22px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 5px 5px 5px 0;
+        }
+
+        .form-button:hover {
+            background: #20558a;
+        }
+
+        [popover] {
+            max-width: 420px;
+            width: calc(100% - 32px);
+            padding: 24px;
+            border: 1px solid #ccd5df;
+            border-radius: 10px;
+            box-shadow: 0 4px 16px #00000025;
+        }
+
+        [popover] h2 {
+            margin-top: 0;
+        }
+
+        .note {
+            background: #e2edf8;
+            padding: 15px;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+
+<body>
+
+<a href="#noi-dung" class="skip-link">Bỏ qua điều hướng</a>
+
+<header class="site-header">
+    <img src="img/logo.svg" alt="FinLab Bank">
+
+    <nav class="site-nav" aria-label="Điều hướng chính">
+        <a href="index.html">Trang chủ</a>
+        <a href="mo-tai-khoan.html">Mở tài khoản</a>
+        <a href="chuyen-tien.html" aria-current="page">Chuyển tiền</a>
+    </nav>
+</header>
+
+<main id="noi-dung" class="container">
+
+    <div class="form-container">
+
+        <h1>Chuyển tiền trực tuyến</h1>
+
+        <p>
+            Vui lòng nhập thông tin giao dịch.
+            Đây là giao diện mô phỏng phục vụ học tập.
+        </p>
+
+        <form action="#" method="get">
+
+            <fieldset>
+                <legend>Thông tin người nhận</legend>
+
+                <div class="field">
+                    <label for="ngan_hang">Ngân hàng nhận *</label>
+
+                    <select id="ngan_hang" name="ngan_hang" required>
+                        <option value="">-- Chọn ngân hàng --</option>
+                        <option value="VCB">Vietcombank</option>
+                        <option value="BIDV">BIDV</option>
+                        <option value="CTG">VietinBank</option>
+                        <option value="TCB">Techcombank</option>
+                        <option value="MB">MB Bank</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="so_tk_nhan">Số tài khoản nhận *</label>
+
+                    <input
+                        id="so_tk_nhan"
+                        name="so_tk_nhan"
+                        type="text"
+                        inputmode="numeric"
+                        pattern="[0-9]{8,19}"
+                        minlength="8"
+                        maxlength="19"
+                        required
+                        list="nguoi-nhan"
+                        autocomplete="off"
+                        aria-describedby="tk_hint">
+
+                    <datalist id="nguoi-nhan">
+                        <option value="12345678">
+                        <option value="9876543210">
+                        <option value="123456789012">
+                    </datalist>
+
+                    <span id="tk_hint" class="hint">
+                        Số tài khoản gồm 8 đến 19 chữ số.
+                    </span>
+                </div>
+
+                <div class="field">
+                    <label for="ten_nguoi_nhan">Tên người nhận *</label>
+
+                    <input
+                        id="ten_nguoi_nhan"
+                        name="ten_nguoi_nhan"
+                        type="text"
+                        required
+                        minlength="2"
+                        maxlength="80"
+                        autocomplete="off">
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Thông tin giao dịch</legend>
+
+                <div class="field">
+                    <label for="so_tien">Số tiền chuyển (VNĐ) *</label>
+
+                    <input
+                        id="so_tien"
+                        name="so_tien"
+                        type="number"
+                        required
+                        min="10000"
+                        max="20000000"
+                        step="1000"
+                        value="1500000">
+
+                    <span class="hint">
+                        Tối thiểu 10.000 đồng, tối đa 20.000.000 đồng.
+                        Số tiền tăng theo bước 1.000 đồng.
+                    </span>
+                </div>
+
+                <div class="field">
+                    <label for="noi_dung">Nội dung chuyển tiền</label>
+
+                    <input
+                        id="noi_dung"
+                        name="noi_dung"
+                        type="text"
+                        maxlength="100"
+                        placeholder="Ví dụ: Chuyen tien hoc phi">
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Xác nhận giao dịch</legend>
+
+                <div class="field">
+                    <label for="otp">Mã OTP *</label>
+
+                    <input
+                        id="otp"
+                        name="otp"
+                        type="text"
+                        inputmode="numeric"
+                        pattern="[0-9]{6}"
+                        maxlength="6"
+                        autocomplete="one-time-code"
+                        required
+                        aria-describedby="otp_hint">
+
+                    <span id="otp_hint" class="hint">
+                        Nhập mã OTP gồm 6 chữ số.
+                        Đây là mã mô phỏng, không phải OTP ngân hàng thật.
+                    </span>
+                </div>
+
+                <p class="note">
+                    Giao dịch chỉ dùng để minh họa cách thiết kế form HTML5.
+                    Không kết nối ngân hàng và không chuyển tiền thật.
+                </p>
+            </fieldset>
+
+            <button
+                type="button"
+                class="form-button"
+                popovertarget="xem-lai">
+                Xem lại giao dịch
+            </button>
+
+            <button type="submit" class="form-button">
+                Xác nhận thông tin
+            </button>
+
+            <button type="reset" class="form-button">
+                Nhập lại
+            </button>
+
+            <div id="xem-lai" popover>
+                <h2>Xem lại giao dịch</h2>
+
+                <p>Vui lòng kiểm tra các thông tin trước khi xác nhận:</p>
+
+                <ul>
+                    <li>Ngân hàng nhận</li>
+                    <li>Số tài khoản người nhận</li>
+                    <li>Tên người nhận</li>
+                    <li>Số tiền chuyển</li>
+                    <li>Nội dung chuyển tiền</li>
+                </ul>
+
+                <p>
+                    Đây là khung xem lại giao dịch minh họa.
+                    Chưa thực hiện chuyển tiền thật.
+                </p>
+
+                <button
+                    type="button"
+                    class="form-button"
+                    popovertarget="xem-lai"
+                    popovertargetaction="hide">
+                    Đóng
+                </button>
+            </div>
+
+        </form>
+
+    </div>
+
+</main>
+
+<footer>
+    <p>
+        FinLab Wallet – Sản phẩm và dữ liệu chỉ dùng cho mục đích học tập,
+        mô phỏng.
+    </p>
+</footer>
+
+</body>
+</html>
