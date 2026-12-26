@@ -58,3 +58,18 @@ Trang chuyển tiền được xây dựng thêm nhằm thực hành thiết k�
 Em đã hoàn thành biểu mẫu mở tài khoản trực tuyến và kiểm thử 10 trường hợp theo bộ dữ liệu được cung cấp. Kết quả cho thấy biểu mẫu đã đáp ứng được một số kiểm tra cơ bản phía trình duyệt.
 
 Một số chức năng nâng cao như kiểm tra dữ liệu nguy hiểm, email trùng và chuẩn hóa dữ liệu cần tiếp tục hoàn thiện ở phía máy chủ.
+
+## Tự kiểm form chuyển tiền (C01–C10)
+
+| Mã | Nội dung kiểm thử | Kết quả thực tế | Đánh giá |
+|---|---|---|---|
+| C01 | Nhập số tiền 5000 đồng | Chrome chặn form vì số tiền thấp hơn mức tối thiểu 10.000 đồng | Đạt |
+| C02 | Nhập số tiền 25000000 đồng | Chrome thông báo giá trị phải nhỏ hơn hoặc bằng 20000000 | Đạt |
+| C03 | Nhập số tiền 1500500 đồng | Chrome thông báo vui lòng nhập giá trị hợp lệ do không đúng bước 1000 đồng | Đạt |
+| C04 | Nhập số tài khoản nhận 1234567 (7 chữ số) | Chrome thông báo vui lòng khớp định dạng yêu cầu | Đạt |
+| C05 | Nhập số tài khoản nhận 99694950AB | Chrome thông báo vui lòng khớp định dạng yêu cầu | Đạt |
+| C06 | Chọn gợi ý Trịnh Thu Bình từ datalist | Ô số tài khoản nhận hiển thị 9969495012, không hiển thị tên người nhận | Đạt |
+| C07 | Nhập OTP 12345 (5 chữ số) | Chrome thông báo vui lòng khớp định dạng yêu cầu | Đạt |
+| C08 | Dán nội dung dài hơn 140 ký tự | Ô nội dung chỉ nhận tối đa 140 ký tự, không cho nhập thêm | Đạt |
+| C09 | Để mặc định ngân hàng nhận là -- Chọn ngân hàng -- rồi nhấn Chuyển tiền | Chrome thông báo "vui lòng chọn 1 mục trong danh sách" | Đạt |
+| C10 | Để trống form, nhấn Xem lại giao dịch | Popover mở, không gửi form và không xuất hiện thông báo validation | Đạt |
