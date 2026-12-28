@@ -95,3 +95,6 @@ Theo bảng tham chiếu của tài liệu TH04, các cặp màu được yêu c
 Đã xây dựng trang ví điện tử FinLab Wallet và sử dụng tệp CSS chung cho các trang trong dự án. Trang ví hiển thị thông tin tài khoản, số dư và 8 giao dịch gần đây. Giao diện đã được kiểm tra trên máy tính, màn hình điện thoại và thao tác điều hướng bằng bàn phím.
 
 Sản phẩm phục vụ mục đích học tập trong học phần CSE703179. Dữ liệu hiển thị là dữ liệu mô phỏng, không phải thông tin của tổ chức tài chính thực tế.
+8. Minh chứng giao diện
+
+- Giao diện Ví của tôi trên máy tính: `02_MINHCHUNG/TH04_vi_desktop.png`.
