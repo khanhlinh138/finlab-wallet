@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ví của tôi – FinLab Wallet</title>
+    <meta name="description" content="Giao diện ví điện tử: số dư và giao dịch gần đây">
+    <meta name="author" content="Nguyễn Khánh Linh">
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#noi-dung">Bỏ qua điều hướng</a>
+
+    <header class="site-header">
+        <div class="container">
+            <a class="brand" href="index.html">
+                <img src="img/logo.svg" alt="" width="32" height="32">
+                FinLab Wallet
+            </a>
+            <nav class="site-nav" aria-label="Điều hướng chính">
+                <ul>
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="mo-tai-khoan.html">Mở tài khoản</a></li>
+                    <li><a href="vi.html" aria-current="page">Ví</a></li>
+                    <li><a href="dashboard.html">Dashboard</a></li>
+                    <li><a href="vay.html">Khoản vay</a></li>
+                    <li><a href="ty-gia.html">Tỷ giá</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="noi-dung" class="container">
+        <h1>Ví của tôi</h1>
+
+        <div class="wallet">
+            <section class="balance-card" aria-labelledby="so-du">
+                <p class="label" id="so-du">Số dư khả dụng · Tài khoản thanh toán</p>
+                <p class="amount">71.504.000 ₫</p>
+                <div class="meta">
+                    <span>Hoàng Đức Hiếu</span>
+                    <span>Số tài khoản •••• 4620</span>
+                    <span>Hạn mức ngày 20.000.000 ₫</span>
+                </div>
+            </section>
+
+            <nav class="actions" aria-label="Thao tác nhanh">
+                <a class="btn" href="chuyen-tien.html">Chuyển tiền</a>
+                <a class="btn" href="#">Quét VietQR</a>
+                <a class="btn" href="#">Nạp tiền</a>
+                <a class="btn" href="#">Lịch sử</a>
+            </nav>
+
+            <section aria-labelledby="gd-gan-day">
+                <h2 id="gd-gan-day">Giao dịch gần đây</h2>
+                <ul class="txn-list">
+                    <li class="txn">
+                        <span class="who">Cửa hàng điện thoại FinLab 093</span>
+                        <span class="amt out">−2.283.000 ₫</span>
+                        <span class="when"><time datetime="2026-10-22T23:59:22+07:00">22/10/2026 23:59 · VietQR</time></span>
+                        <span><span class="badge badge-ok">Thành công</span></span>
+                    </li>
+                    <li class="txn">
+                        <span class="who">Trung tâm ngoại ngữ FinLab 077</span>
+                        <span class="amt out">−8.350.000 ₫</span>
+                        <span class="when"><time datetime="2026-10-19T15:32:36+07:00">19/10/2026 15:32 · Internet Banking</time></span>
+                        <span><span class="badge badge-ok">Thành công</span></span>
+                    </li>
+                    <li class="txn">
+                        <span class="who">Nhà thuốc FinLab 050</span>
+                        <span class="amt out">−102.000 ₫</span>
+                        <span class="when"><time datetime="2026-10-17T13:34:02+07:00">17/10/2026 13:34 · VietQR</time></span>
+                        <span><span class="badge badge-ok">Thành công</span></span>
+                    </li>
+                    <li class="txn">
+                        <span class="who">Học phí FinLab 102</span>
+                        <span class="amt out">−3.213.000 ₫</span>
+                        <span class="when"><time datetime="2026-10-16T07:27:49+07:00">16/10/2026 07:27 · Internet Banking</time></span>
+                        <span><span class="badge badge-ok">Thành công</span></span>
+                    </li>
+                    <li class="txn">
+                        <span class="who">Quán phở FinLab 052</span>
+                        <span class="amt out">−39.000 ₫</span>
+                        <span class="when"><time datetime="2026-10-01T14:06:43+07:00">01/10/2026 14:06 · Ví điện tử</time></span>
+                        <span><span class="badge badge-ok">Thành công</span></span>
+                    </li>
+                    <li class="txn">
+                        <span class="who">Nhà thuốc FinLab 051</span>
+                        <span class="amt out">−88.000 ₫</span>
+                        <span class="when"><time datetime="2026-09-26T11:32:59+07:00">26/09/2026 11:32 · Ví điện tử</time></span>
+                        <span><span class="badge badge-ok">Thành công</span></span>
+                    </li>
+                    <li class="txn">
+                        <span class="who">Điện máy FinLab 099</span>
+                        <span class="amt out">−3.797.000 ₫</span>
+                        <span class="when"><time datetime="2026-09-14T19:41:36+07:00">14/09/2026 19:41 · VietQR</time></span>
+                        <span><span class="badge badge-ok">Thành công</span></span>
+                    </li>
+                    <li class="txn">
+                        <span class="who">Nhận chuyển khoản</span>
+                        <span class="amt in">+2.705.000 ₫</span>
+                        <span class="when"><time datetime="2026-09-11T16:26:50+07:00">11/09/2026 16:26 · Internet Banking</time></span>
+                        <span><span class="badge badge-ok">Thành công</span></span>
+                    </li>
+                </ul>
+                <p class="note">Tài khoản TK00366, 8 giao dịch mới nhất trong transactions.csv.</p>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>FinLab Wallet là sản phẩm mô phỏng phục vụ học phần CSE703179, Trường Công nghệ số liên ngành, Đại học Phenikaa. Dữ liệu và lãi suất là dữ liệu tổng hợp, không phải thông tin của tổ chức tài chính nào.</p>
+        </div>
+    </footer>
+</body>
+</html>
