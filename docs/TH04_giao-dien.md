@@ -98,3 +98,4 @@ Sản phẩm phục vụ mục đích học tập trong học phần CSE703179. 
 8. Minh chứng giao diện
 
 - Giao diện Ví của tôi trên máy tính: `02_MINHCHUNG/TH04_vi_desktop.png`.
+- Giao diện Ví của tôi trên điện thoại (390px): `02_MINHCHUNG/TH04_vi_mobile.png`.
