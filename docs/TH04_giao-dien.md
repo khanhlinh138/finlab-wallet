@@ -86,9 +86,23 @@ Kết quả công cụ hiển thị: KẾT LUẬN: đạt.
 
 6. Kiểm tra độ tương phản màu sắc
 
-Giao diện sử dụng các màu theo bảng màu của bài thực hành, gồm màu xanh navy, đỏ burgundy, vàng gold, màu chữ và màu nền.
+Đã kiểm tra tỷ lệ tương phản của các cặp màu chữ và màu nền trong tệp `web/css/style.css` theo tiêu chí WCAG 4,5:1 đối với văn bản thông thường.
 
-Theo bảng tham chiếu của tài liệu TH04, các cặp màu được yêu cầu có tỷ lệ tương phản tối thiểu 4,5:1 đối với văn bản thông thường. Cần đối chiếu lại các cặp màu trên giao diện thực tế bằng công cụ đo tương phản trước khi kết luận tất cả đều đạt.
+| Cặp màu chữ / nền | Tỷ lệ tương phản | Kết quả |
+|---|---:|---|
+| Navy / trắng | 14,68:1 | Đạt |
+| Navy-2 / trắng | 11,34:1 | Đạt |
+| Burgundy / trắng | 10,75:1 | Đạt |
+| Gold / trắng | 2,45:1 | Không đạt |
+| Ink / trắng | 18,85:1 | Đạt |
+| Ink-2 / trắng | 11,30:1 | Đạt |
+| OK / nền OK | 5,58:1 | Đạt |
+| Warn / nền Warn | 5,23:1 | Đạt |
+| Err / nền Err | 6,18:1 | Đạt |
+
+Màu Gold (`#D99A00`) được sử dụng làm viền focus bàn phím, không sử dụng làm màu chữ trên nền trắng. Vì vậy, không dùng cặp Gold / trắng làm màu chữ thông thường.
+
+Kết quả cho thấy các cặp màu chữ và nền được kiểm tra, ngoại trừ Gold / trắng, đạt ngưỡng tương phản 4,5:1.
 
 7. Kết luận
 
